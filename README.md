@@ -6,8 +6,8 @@
 
 ## 1. Industrial Data Logger & Gateway (10/2026 – 11/2026)
 * **Vai trò:** Thiết kế phần cứng (Schematic & PCB Layout).
-* **Mô tả:** Bo mạch 2 lớp thu thập dữ liệu cảm biến và chuyển đổi giao tiếp truyền thông công nghiệp. Tích hợp đồng hồ thời gian thực DS3231, lưu trữ thẻ nhớ MicroSD (SPI), chuẩn truyền thông RS485 và cổng USB Type-C.
-* **Công nghệ:** Altium Designer, STM32F103C8T6, RS485 (SP3485), DS3231, MicroSD (SPI), USB Type-C.
+* **Mô tả:** Bo mạch 2 lớp thu thập dữ liệu cảm biến và chuyển đổi giao tiếp truyền thông công nghiệp. Lưu trữ thẻ nhớ MicroSD (SPI), chuẩn truyền thông RS485 và cổng USB Type-C.
+* **Công nghệ:** Altium Designer, STM32F103C8T6, RS485 (SP3485), MicroSD (SPI), USB Type-C.
 
 <p>
   <img src="Hardware-Portfolio/images/Industrial-DataLogger-Gateway-STM32/anh_3d_truoc.png" width="280" />
