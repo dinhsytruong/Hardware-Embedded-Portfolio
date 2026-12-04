@@ -23,7 +23,21 @@
 * **Công nghệ:** Altium Designer, Arduino, ZigBee, DHT22, LCD I2C, C/C++.
 * **Hình ảnh thiết kế & Sản phẩm:**
 
-![ZigBee PCB](images/ten_file_anh_3.png)
+### Bo mạch Phát (Transmitter)
+![ZigBee Trans 3D Front](images/ZigBee-Wireless-Monitoring-Control/Trans/3D_truoc.png)
+![ZigBee Trans 3D Back](images/ZigBee-Wireless-Monitoring-Control/Trans/3D_sau.png)
+![ZigBee Trans 2D](images/ZigBee-Wireless-Monitoring-Control/Trans/2D.png)
+
+### Bo mạch Nhận (Receiver)
+![ZigBee Receive 3D Front](images/ZigBee-Wireless-Monitoring-Control/recieve/3D_truoc.png)
+![ZigBee Receive 3D Back](images/ZigBee-Wireless-Monitoring-Control/recieve/3D_sau.png)
+![ZigBee Receive 2D](images/ZigBee-Wireless-Monitoring-Control/recieve/2D.png)
+
+### Sản phẩm hoàn thiện thực tế
+![ZigBee Real 1](images/ZigBee-Wireless-Monitoring-Control/anh_mach_thuc_te/1.jpg)
+![ZigBee Real 2](images/ZigBee-Wireless-Monitoring-Control/anh_mach_thuc_te/2.jpg)
+![ZigBee Real 3](images/ZigBee-Wireless-Monitoring-Control/anh_mach_thuc_te/3.jpg)
+![ZigBee Real 4](images/ZigBee-Wireless-Monitoring-Control/anh_mach_thuc_te/4.jpg)
 
 ---
 
@@ -33,7 +47,9 @@
 * **Công nghệ:** Arduino, BLDC Motor, Dust Sensor, LCD I2C, C/C++.
 * **Hình ảnh dự án:**
 
-![Air Purifier](images/ten_file_anh_4.png)
+![Air Purifier 3D Front](images/Smart-Air-Purifier-Arduino/anh_3d_truoc.png.png)
+![Air Purifier 3D Back](images/Smart-Air-Purifier-Arduino/anh_3d_sau.png.png)
+![Air Purifier 2D](images/Smart-Air-Purifier-Arduino/anh_2d.png.png)
 
 ---
 
@@ -43,7 +59,11 @@
 * **Công nghệ:** ESP32-S3, UART, GPIO, PWM, PS2 Controller, Motor Driver, C/C++.
 * **Hình ảnh dự án:**
 
-![Sweeping Robot](images/ten_file_anh_5.png)
+![Sweeping Robot 1](images/Smart-Sweeping-Robot-ESP32S3/Hình%205.jpg)
+![Sweeping Robot 2](images/Smart-Sweeping-Robot-ESP32S3/Hình%208.jpg)
+![Sweeping Robot 3](images/Smart-Sweeping-Robot-ESP32S3/Hình%209.jpg)
+![Sweeping Robot 4](images/Smart-Sweeping-Robot-ESP32S3/Hình%2012.jpg)
+![Sweeping Robot 5](images/Smart-Sweeping-Robot-ESP32S3/Hình%2013.jpg)
 
 ---
 
@@ -53,4 +73,7 @@
 * **Công nghệ:** Arduino, PS2 Controller, Stepper Motor, GPIO, PWM, C/C++.
 * **Hình ảnh dự án:**
 
-![Robotic Arm Car](images/ten_file_anh_6.png)
+![Robotic Arm 3D Front](images/Remote-Controlled-Robotic-Arm-Car/anh_3D_truoc.png)
+![Robotic Arm 3D Back](images/Remote-Controlled-Robotic-Arm-Car/anh_3D_sau.png)
+![Robotic Arm 2D](images/Remote-Controlled-Robotic-Arm-Car/anh_2D.png)
+![Robotic Arm Real](images/Remote-Controlled-Robotic-Arm-Car/anh_xegapdovat.jpg)
