@@ -10,8 +10,10 @@
 * **Công nghệ:** Altium Designer, STM32F103C8T6, RS485 (SP3485), DS3231, MicroSD (SPI), USB Type-C.
 * **Hình ảnh thiết kế:**
 
-![Data Logger 3D](images/ten_file_anh_1.png)
-![Data Logger Schematic](images/ten_file_anh_2.png)
+![Data Logger 3D](images/anh_3d_truoc.png)
+![Data Logger 3D](images/anh_3d_sau.png)
+![Data Logger 2D](images/anh_2d_top.png)
+![Data Logger 2D](images/anh_2d_bottom.png)
 
 ---
 
